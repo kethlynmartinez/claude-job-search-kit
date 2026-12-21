@@ -1,42 +1,38 @@
-# Skills de escrita (opcional)
+# A skill de escrita: natural-writing
 
-Texto de currículo, carta e LinkedIn escrito por IA costuma ter vícios reconhecíveis: "não é X, é Y", frases do mesmo tamanho, listas de três itens, "no mundo atual", gerúndio de enfeite. Recrutadores notam.
+Texto escrito por IA costuma entregar a origem: "não é X, é Y", frases do mesmo tamanho, listas de três itens, "no mundo atual", gerúndio de enfeite, palavras como "apaixonada" e "alavancar". Recrutadores percebem, e um currículo com cara de chatbot perde a confiança rápido.
 
-Para português do Brasil existem duas skills prontas, de Fabio Brolesi, em [github.com/brolesi/linguagem-simples](https://github.com/brolesi/linguagem-simples):
+A `natural-writing` é o último editor do kit. Ela roda depois que o rascunho está pronto e deixa o texto simples, direto e profissional, sem mudar nenhum fato.
 
-- `sem-cara-de-ia` revisa qualquer texto para tirar esses vícios, sem inventar fato. Tem os modos leve, padrão, forte e só diagnóstico, e aprende o seu jeito de escrever se você mandar uma amostra.
-- `linguagem-simples` escreve e simplifica textos para o público geral e documentos oficiais, e já inclui a revisão anti-IA.
+## O que ela faz
 
-Para currículo, carta, e-mail para recrutador e LinkedIn, a que importa é a `sem-cara-de-ia`. Ela usa o catálogo e o verificador que ficam dentro da `linguagem-simples`, então as duas precisam estar instaladas lado a lado.
+- Corrige primeiro a estrutura (a fórmula "não é X, é Y", ritmo uniforme, trios, fechos vazios), depois as frases, as palavras e a tipografia.
+- Mantém o registro de cada texto: formal e compacto nos tópicos do currículo, profissional e cordial na carta, breve e educado no e-mail para recrutador, cordial e profissional na DM.
+- Nunca acrescenta elogio, motivação ou opinião que o original não tinha.
+- No fim, confirma quais números, datas e cargos conferiu.
 
-## Por que não estão neste repositório
+## Onde ela roda
 
-São trabalho de outra pessoa, com licença própria (MIT) e com atualizações. Copiar para cá deixaria a sua cópia velha e misturaria autorias. Instale pelo original.
+`resume-rewriter`, `cover-letter-writer` e `linkedin-reviewer` a chamam como último passo. Você também pode usá-la sozinha: "rode a natural-writing neste parágrafo", ou "isto parece IA? só diagnóstico".
 
-## Instalar
+## Modos
 
-Como plugin do Claude Code:
+- Leve: só os padrões fortes e os restos de chatbot.
+- Padrão (o normal): estrutura, ritmo e palavras.
+- Só diagnóstico: não reescreve, lista os problemas com o trecho e a sugestão.
 
-```bash
-claude plugin marketplace add brolesi/linguagem-simples
-```
+## Quem manda
 
-```bash
-claude plugin install linguagem-simples@linguagem-simples
-```
+1. `profile/PROFILE.md` (os fatos).
+2. `RULES.md` (o seu estilo: pontuação, palavras proibidas, como nomear empregadores).
+3. `natural-writing`.
 
-Ou copiando as pastas `skills/linguagem-simples` e `skills/sem-cara-de-ia` para `~/.claude/skills/`. O passo a passo completo está no README do repositório deles. Leia o que você instala antes de rodar, principalmente o script `verificar.py`.
+Se a skill sugerir algo que as suas regras proíbem, valem as suas regras. Se você usa travessão ou pergunta retórica de propósito, escreva isso no `RULES.md` e eles ficam.
 
-## Como o kit usa
+## Deixe com o seu jeito
 
-As skills `cover-letter-writer`, `linkedin-reviewer` e `resume-rewriter` têm uma última passada opcional. Se `sem-cara-de-ia` estiver instalada, elas a rodam no texto final, em modo leve ou padrão, com estas regras do kit:
+A lista de padrões no `SKILL.md` é um arquivo de texto comum. Acrescente os vícios que você pega nos seus rascunhos ou tire um que não te incomoda. Para outro idioma, copie a pasta e traduza os padrões, principalmente a parte dos calques.
 
-- a passada não pode mudar fato, número, data nem cargo;
-- o `RULES.md` e o `PROFILE.md` valem mais que a skill de escrita (por exemplo, se você usa travessão de propósito, ele fica);
-- se a skill de escrita sugerir algo que o `RULES.md` proíbe, vale o `RULES.md`.
+## Créditos
 
-Sem a skill instalada, o kit segue funcionando. Os textos só não passam pela revisão extra.
-
-## Para outros idiomas
-
-Essas duas skills são só em português. Para inglês ou outro idioma, use a skill `language-tutor` do kit no modo redator, que corta clichês e palavras de enchimento, e confira o texto final uma vez em voz alta.
+A ideia de corrigir a estrutura antes do vocabulário, e vários dos padrões, vêm de trabalhos públicos sobre texto escrito por IA, entre eles o projeto [linguagem-simples](https://github.com/brolesi/linguagem-simples), de Fabio Brolesi (MIT), e os projetos que ele cita. O texto desta skill foi escrito para este kit.

@@ -50,7 +50,7 @@ Três agentes, que leem e avaliam sem editar seus arquivos:
 - `senior-recruiter` pontua currículo, LinkedIn ou respostas de formulário como uma triagem faria, com correções em ordem.
 - `board-reviewer` mantém a lista de vagas sem duplicatas, contradições e links mortos.
 
-Sete skills, para tarefas pontuais:
+Oito skills, para tarefas pontuais:
 
 - `job-fit-analyzer` diz se vale se candidatar, com nota de 0 a 100.
 - `resume-rewriter` adapta o currículo a uma vaga.
@@ -59,6 +59,7 @@ Sete skills, para tarefas pontuais:
 - `salary-negotiator` calcula o número a pedir e escreve os roteiros de negociação.
 - `linkedin-reviewer` avalia o perfil e reescreve cada seção.
 - `language-tutor` treina conversação e revisa textos em outro idioma.
+- `natural-writing` é o editor final: deixa qualquer texto de candidatura simples, direto e profissional, sem mexer em nenhum fato.
 
 Mais dois scripts em Python, `ats_check.py` (testa como um robô lê o PDF) e `html_to_pdf.py` (gera o PDF do currículo), e modelos em branco para perfil, regras, tabela de salários e painel de vagas.
 
@@ -98,7 +99,7 @@ O painel começa como um CSV. Se o seu app do Claude publica artefatos com banco
 
 ## Texto com cara de gente
 
-Currículo, carta e LinkedIn escritos por IA costumam entregar a origem. Para português do Brasil, o kit se encaixa com as skills `sem-cara-de-ia` e `linguagem-simples`, de Fabio Brolesi. Elas não vêm neste repositório. Instale pelo repositório original e as skills de escrita do kit passam a usá-las como última passada. Detalhes em [pt-BR/docs/writing-skill.md](pt-BR/docs/writing-skill.md).
+Currículo, carta e LinkedIn escritos por IA costumam entregar a origem. A skill `natural-writing` é o último editor do kit: deixa o texto simples, direto e ainda profissional, tira os vícios de texto de máquina e nunca muda um fato. As skills de currículo, carta e LinkedIn a chamam sozinhas. Detalhes em [pt-BR/docs/writing-skill.md](pt-BR/docs/writing-skill.md).
 
 ## Privacidade
 
@@ -106,7 +107,7 @@ Seus dados ficam em `job-search/`, na sua máquina. Se a pasta de trabalho for u
 
 ## Limites
 
-São prompts, e o comportamento do modelo varia. Os três agentes e as sete skills foram testados uma vez cada, com uma candidata fictícia e erros plantados de propósito. Não há testes automatizados. Sites de vagas mudam e bloqueiam automação, então `job-search/sources.md` é um ponto de partida. ATS, salários e convenções de currículo mudam por país e empresa.
+São prompts, e o comportamento do modelo varia. Os três agentes e sete das oito skills foram testados uma vez cada (a `natural-writing` é nova e ainda não foi testada), com uma candidata fictícia e erros plantados de propósito. Não há testes automatizados. Sites de vagas mudam e bloqueiam automação, então `job-search/sources.md` é um ponto de partida. ATS, salários e convenções de currículo mudam por país e empresa.
 
 ## Contribuir e licença
 

@@ -44,4 +44,4 @@ Escolha 3 pontos em que um resultado concreto da pessoa resolve um problema conc
 - **O `PROFILE.md` vale mais** que qualquer currículo, texto de LinkedIn ou rascunho. Aponte toda afirmação deles que o `PROFILE.md` contradiga e nunca copie essa afirmação para texto novo.
 - **Anos de experiência:** conte só os anos na função da vaga. Faltar pouco (por exemplo 2,5 de 3+ anos) é limite, não eliminatório: diga isso, use datas exatas, nunca arredonde para cima e cite a experiência vizinha à parte.
 - **Sem permissão de escrita?** Se a execução for só leitura, devolva o texto da linha do painel ou do arquivo em vez de gravar.
-- **Última passada de escrita (opcional).** Se a skill `sem-cara-de-ia` estiver instalada, rode-a no texto final em modo leve ou padrão. Ela não pode mudar fato, número, data nem cargo, e o `RULES.md` e o `PROFILE.md` valem mais que ela. Veja `docs/writing-skill.md`.
+- **Última passada de escrita.** Rode a skill `natural-writing` no texto final (modo leve ou padrão). Ela não pode mudar fato, número, data nem cargo, e o `RULES.md` e o `PROFILE.md` valem mais que ela.

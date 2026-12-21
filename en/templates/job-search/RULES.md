@@ -21,6 +21,7 @@
 - **(example)** AI appears as a tool, never "AI for X" or "with AI support".
 
 ## 3. Writing style (edit freely)
+The `natural-writing` skill reads this section on every final pass. Whatever you write here beats its defaults.
 - **(example)** In running text: no em dash, no colons, no hype. Use a new sentence or a comma. The em dash is fine outside running text (CV role line, headings); use an en dash for date ranges.
 - **(example)** Banned words: passionate, seamless, leverage, elevate, robust, innovative, results-oriented.
 - **(example)** Do not name employers in cover letters or form answers; describe them ("an online course platform of a ministry", "a B2B training edtech"). The CV and mandatory company fields keep the real names.

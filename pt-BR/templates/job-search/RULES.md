@@ -21,6 +21,7 @@
 - **(exemplo)** IA aparece como ferramenta, nunca "IA para X" ou "com apoio de IA".
 
 ## 3. Estilo de texto (edite à vontade)
+A skill `natural-writing` lê esta seção em toda passada final. O que você escrever aqui vale mais que o padrão dela.
 - **(exemplo)** No texto corrido: sem travessão, sem dois-pontos, sem hipérbole. Use frase nova ou vírgula. Travessão vale fora do texto corrido (linha de cargo do currículo, títulos); travessão curto em intervalos de datas.
 - **(exemplo)** Palavras proibidas: apaixonada, incrível, inovador, orientada a resultados.
 - **(exemplo)** Em cartas e respostas de formulário, não nomear empregadores; descrever ("uma plataforma de cursos on-line do governo", "uma edtech de treinamento corporativo"). O currículo e os campos obrigatórios de empresa mantêm os nomes.

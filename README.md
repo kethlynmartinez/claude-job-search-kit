@@ -50,7 +50,7 @@ Three agents, which read and judge without editing your files:
 - `senior-recruiter` scores a CV, a LinkedIn profile or form answers the way a screener would, with ranked fixes.
 - `board-reviewer` keeps the job list free of duplicates, contradictions and dead links.
 
-Seven skills, for specific tasks:
+Eight skills, for specific tasks:
 
 - `job-fit-analyzer` tells you whether a job is worth applying to, with a 0 to 100 score.
 - `resume-rewriter` tailors the CV to one job.
@@ -59,6 +59,7 @@ Seven skills, for specific tasks:
 - `salary-negotiator` works out the number to ask and writes the negotiation scripts.
 - `linkedin-reviewer` evaluates the profile and rewrites each section.
 - `language-tutor` practices conversation and edits texts in a second language.
+- `natural-writing` is the final editor: it makes any application text plain, direct and professional without touching a fact.
 
 Two Python scripts, `ats_check.py` (tests how a robot reads the PDF) and `html_to_pdf.py` (builds the CV PDF), plus blank templates for your profile, your rules, a salary table and the job board.
 
@@ -98,7 +99,7 @@ The board starts as a CSV. If your Claude app publishes artifacts with a databas
 
 ## Text that sounds like a person
 
-CVs, letters and LinkedIn texts written by AI tend to give themselves away. For Brazilian Portuguese, the kit works with the `sem-cara-de-ia` and `linguagem-simples` skills by Fabio Brolesi. They are not part of this repository. Install them from the original repository and the kit's writing skills will use them as a last pass. Details in [en/docs/writing-skill.md](en/docs/writing-skill.md). Those skills are in Portuguese only.
+CVs, letters and LinkedIn texts written by AI tend to give themselves away. The `natural-writing` skill is the kit's last editor: it keeps the text simple, direct and still professional, removes the machine-written habits, and never changes a fact. The CV, letter and LinkedIn skills call it automatically. Details in [en/docs/writing-skill.md](en/docs/writing-skill.md).
 
 ## Privacy
 
@@ -106,7 +107,7 @@ Your data stays in `job-search/`, on your machine. If your workspace is a git re
 
 ## Limits
 
-These are prompts, and model behavior varies. The three agents and seven skills were tested once each, on a fictional candidate with planted errors. There are no automated tests. Job sites change and block automation, so `job-search/sources.md` is a starting point. ATS behavior, salaries and CV conventions differ by country and company.
+These are prompts, and model behavior varies. The three agents and seven of the eight skills were tested once each (`natural-writing` is new and has not been tested yet), on a fictional candidate with planted errors. There are no automated tests. Job sites change and block automation, so `job-search/sources.md` is a starting point. ATS behavior, salaries and CV conventions differ by country and company.
 
 ## Contributing and license
 
