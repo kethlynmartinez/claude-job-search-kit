@@ -59,3 +59,4 @@ List:
 - **`PROFILE.md` wins** over any CV, LinkedIn text or draft. Flag every claim in them that `PROFILE.md` contradicts, and never copy such a claim into new text.
 - **Years of experience:** count only years in the job's function. A near miss (for example 2.5 of 3+ years) is borderline, not eliminatory: say so, use exact dates, never round up, and mention adjacent experience separately.
 - **No write access?** If the run is read-only, output the board row or file text instead of writing it.
+- **Optional writing pass.** For a Portuguese CV, if the `sem-cara-de-ia` skill is installed, run it on the summary and final bullets in light mode before building the PDF. It must not change any fact, number, date or title, and `RULES.md` and `PROFILE.md` beat it. See `docs/writing-skill.md`.
