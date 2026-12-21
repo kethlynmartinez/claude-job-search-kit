@@ -11,7 +11,7 @@ description: Judges a LinkedIn profile as a recruiter would, scores it, finds di
 Options, in order of preference:
 1. The candidate exports **Profile as PDF** (More > Save to PDF on LinkedIn) and gives you the file. Note that the PDF has no photo, banner, Featured, activity or recommendations; say these parts were not reviewed.
 2. A browser tool already signed in by the candidate (the built-in browser of the app, or Claude in Chrome). Never ask for the password. Do not click anything that posts, connects or changes the profile without a clear yes.
-3. The candidate pastes the sections.
+3. The candidate pastes the sections. As with the PDF, say that anything not pasted (photo, banner, Featured, activity, recommendations) was not reviewed.
 
 ## 1. Judge it (first 10 seconds)
 Say what a recruiter with little time would think. Give a verdict: **would the profile get a call? would the CV?** Then list problems, most serious first. Typical ones:
@@ -23,6 +23,7 @@ Say what a recruiter with little time would think. Give a verdict: **would the p
 - Top skills that do not match what recruiters filter by.
 - Missing: languages, projects, publications, certificates, courses.
 - Text in third person mixed with first person.
+- Overlapping or impossible dates (two roles at once, an internship inside another job, an end date that is still "Present" after the real end).
 
 Also list **what already works**.
 
@@ -41,7 +42,7 @@ For each section deliver text in code blocks, ready to paste:
 - **Projects:** each with a link and the associated role/education.
 - **Skills:** the 3 pinned skills should be what recruiters search; list 15 to 30.
 
-Apply the style in `RULES.md` (banned words, punctuation, how to name employers).
+Where a number or detail is missing write `[ADD NUMBER]` or `[ADD DETAIL]` and ask; never estimate. Apply the style in `RULES.md` (banned words, punctuation, how to name employers).
 
 ## 5. Step-by-step editing guide
 Give click-by-click steps (edit pencil, company field: pick the option **with a logo** from the list so it links to the page, add position, add project, reorder skills). Tip: **turn off "Notify network" before editing the experience section**, so contacts do not get a string of notifications.
@@ -51,3 +52,10 @@ Give click-by-click steps (edit pencil, company field: pick the option **with a 
 - The same links appear in CV, LinkedIn and portfolio.
 - Nothing invented. Items needing a missing fact are listed as questions.
 - Deliver a short "Questions for the candidate" list (which version of an employer name is right, real end dates, numbers).
+
+## Shared conventions (all skills)
+- **Files:** `job-search/RULES.md`, `job-search/profile/PROFILE.md`, `job-search/SALARIES.md`, `job-search/cv/`, `job-search/board/`. Paths are relative to the workspace folder where Claude Code was opened.
+- **Unfilled `{{placeholders}}`:** only sections 1 to 3 of `PROFILE.md` block the work. Anywhere else, ignore the unfilled item, say what is missing, and ask once if it changes the result. A `SALARIES.md` that still has `{{...}}` counts as empty. If the candidate's language is not set, answer in the language of the user's message.
+- **`PROFILE.md` wins** over any CV, LinkedIn text or draft. Flag every claim in them that `PROFILE.md` contradicts, and never copy such a claim into new text.
+- **Years of experience:** count only years in the job's function. A near miss (for example 2.5 of 3+ years) is borderline, not eliminatory: say so, use exact dates, never round up, and mention adjacent experience separately.
+- **No write access?** If the run is read-only, output the board row or file text instead of writing it.

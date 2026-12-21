@@ -17,6 +17,10 @@ Before starting, ask only what is missing from the board or the conversation: ro
 The 3 strongest real points to negotiate with (a rare skill mix, the company's urgency, a real competing offer).
 
 ## 3. The number
+- **When the number is said:** put it in writing only when there is an offer or a direct request for it. In a first contact with a recruiter, do not volunteer a number (see `RULES.md`, Salary).
+- **No rules set (blank floor or ceiling, empty `SALARIES.md`):** use the posted range and market data, propose one number with the calculation, ask the candidate for a floor, and say the rules were blank.
+- **Annual figures:** say whether they are divided by 12 or by 14 payments (some countries pay 13th and 14th salaries).
+- If the candidate is short of the required experience, the top of the range is unlikely: say so.
 - A single number, computed by the candidate's rule (table, contractor multiplier, city adjustment, ceiling or floor). Show the calculation.
 - If the candidate's ceiling is clearly below the market for this job, say so in a "Warning" section with the range and sources. The decision stays with the candidate.
 - Abroad: propose a number with the calculation and let the candidate decide.
@@ -39,3 +43,10 @@ The minimum package the candidate should accept, and the signs it is better to d
 - Never suggest faking a competing offer.
 - Remember salary data is approximate.
 - After the decision, update the `asking_salary` field on the board.
+
+## Shared conventions (all skills)
+- **Files:** `job-search/RULES.md`, `job-search/profile/PROFILE.md`, `job-search/SALARIES.md`, `job-search/cv/`, `job-search/board/`. Paths are relative to the workspace folder where Claude Code was opened.
+- **Unfilled `{{placeholders}}`:** only sections 1 to 3 of `PROFILE.md` block the work. Anywhere else, ignore the unfilled item, say what is missing, and ask once if it changes the result. A `SALARIES.md` that still has `{{...}}` counts as empty. If the candidate's language is not set, answer in the language of the user's message.
+- **`PROFILE.md` wins** over any CV, LinkedIn text or draft. Flag every claim in them that `PROFILE.md` contradicts, and never copy such a claim into new text.
+- **Years of experience:** count only years in the job's function. A near miss (for example 2.5 of 3+ years) is borderline, not eliminatory: say so, use exact dates, never round up, and mention adjacent experience separately.
+- **No write access?** If the run is read-only, output the board row or file text instead of writing it.

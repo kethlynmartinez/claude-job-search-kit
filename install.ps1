@@ -40,6 +40,6 @@ if (Test-Path $jobSearch) {
 
 $scripts = Join-Path $Workspace 'scripts'
 New-Item -ItemType Directory -Force $scripts | Out-Null
-Copy-Item (Join-Path $root 'scripts\ats_check.py') $scripts -Force
+Get-ChildItem (Join-Path $root 'scripts') -Filter *.py | ForEach-Object { Copy-Item $_.FullName $scripts -Force }
 
 Write-Host "`nDone. Next: open Claude Code in $Workspace and fill job-search/profile/PROFILE.md and job-search/RULES.md."

@@ -27,7 +27,7 @@ This kit packages a workflow that was built and refined over weeks of real use (
 | `salary-negotiator` | skill | The number to ask, offer evaluation, and e-mail / phone / in-person scripts. |
 | `linkedin-reviewer` | skill | Judges a LinkedIn profile, finds divergences with your CV, rewrites each section with click-by-click steps. |
 | `language-tutor` | skill | Conversation practice and native-level editing in a second language. |
-| `scripts/ats_check.py` | script | Reads a CV PDF with three libraries and checks keywords and text order. |
+| `scripts/ats_check.py`, `scripts/html_to_pdf.py` | scripts | Read a CV PDF with three libraries and check keywords and text order; render a simple HTML CV to PDF. |
 | Board | template | One list of jobs, as a CSV or as a visual Claude artifact with a database. |
 | Daily search | template | A prompt and instructions to run the scout every day at the hour you choose. |
 
@@ -109,7 +109,7 @@ Full guide: [en/docs/usage.md](en/docs/usage.md). Setup: [en/docs/setup.md](en/d
 - These are prompts, not guarantees; model behavior varies.
 - Job sites change and block automation; `job-search/sources.md` is a starting map, not a promise.
 - ATS behavior, salary data and CV conventions differ by country and company.
-- Tested so far: the three agents on a fictional candidate (see the commit history). The seven skills are used in real life by the author but have no automated tests.
+- Tested so far: the three agents and the seven skills, each run once on a fictional candidate with planted errors (false CV claims, a duplicate and a closed job on the board, mismatched LinkedIn dates). The fixes from those runs are in the commit history. There are no automated tests, and the web search of `job-scout` was only exercised on a small sweep.
 
 ### Contributing
 Issues and pull requests are welcome: sources by country, templates, translations, new skills. Never include real personal data in examples.
@@ -142,7 +142,7 @@ Este kit empacota um fluxo construído e refinado ao longo de semanas de uso rea
 | `salary-negotiator` | skill | O número a pedir, avaliação de proposta e roteiros de e-mail, telefone e presencial. |
 | `linkedin-reviewer` | skill | Julga o LinkedIn, acha divergências com o currículo, reescreve cada seção com passo a passo de cliques. |
 | `language-tutor` | skill | Conversação e revisão em nível nativo de um segundo idioma. |
-| `scripts/ats_check.py` | script | Lê o PDF do currículo com três bibliotecas e confere palavras-chave e ordem do texto. |
+| `scripts/ats_check.py`, `scripts/html_to_pdf.py` | scripts | Leem o PDF do currículo com três bibliotecas e conferem palavras-chave e ordem do texto; geram PDF a partir de um currículo em HTML simples. |
 | Painel | modelo | Uma lista única de vagas, em CSV ou como artefato visual do Claude com banco de dados. |
 | Busca diária | modelo | Um prompt e instruções para rodar o scout todo dia no horário que você escolher. |
 
@@ -224,7 +224,7 @@ Guia completo: [pt-BR/docs/usage.md](pt-BR/docs/usage.md). Instalação: [pt-BR/
 - São prompts, não garantias; o comportamento do modelo varia.
 - Sites de vagas mudam e bloqueiam automação; o `job-search/sources.md` é um mapa inicial, não uma promessa.
 - ATS, dados salariais e convenções de currículo mudam por país e empresa.
-- Testado até agora: os três agentes com uma candidata fictícia (veja o histórico de commits). As sete skills são usadas na vida real pela autora, mas não têm testes automatizados.
+- Testado até agora: os três agentes e as sete skills, cada um rodado uma vez com uma candidata fictícia e erros plantados (afirmações falsas no currículo, uma duplicata e uma vaga encerrada no painel, datas divergentes no LinkedIn). As correções dessas rodadas estão no histórico de commits. Não há testes automatizados, e a busca na web do `job-scout` só foi exercitada numa varredura pequena.
 
 ### Contribuir
 Issues e pull requests são bem-vindos: fontes por país, modelos, traduções, novas skills. Nunca inclua dados pessoais reais em exemplos.

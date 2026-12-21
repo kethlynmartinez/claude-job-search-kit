@@ -39,10 +39,17 @@ Os 3 fatos do histórico que fariam um recrutador parar e prestar atenção. Vir
 
 ## 6. Próximos passos
 - Qual versão de currículo usar e se precisa de versão nova.
-- Pretensão sugerida (de `job-search/SALARIES.md`).
+- Pretensão sugerida (de `job-search/SALARIES.md`; se estiver vazio, use a faixa da vaga, diga que o arquivo está vazio e peça à pessoa que preencha).
 - Registrar ou atualizar a vaga no painel (`job-search/board/BOARD.md`), com a nota de fit no começo do campo `note`.
 
 ## Formato e regras
 - Títulos claros, notas em tabela simples.
 - Franqueza. Nunca suba nota para agradar. Só pontue o que os fatos sustentam; se algo não estiver claro, pergunte.
 - Se a pessoa quiser se candidatar a uma vaga de nota baixa, respeite e avise uma vez, com o motivo.
+
+## Convenções comuns (todas as skills)
+- **Arquivos:** `job-search/RULES.md`, `job-search/profile/PROFILE.md`, `job-search/SALARIES.md`, `job-search/cv/`, `job-search/board/`. Os caminhos são relativos à pasta de trabalho em que o Claude Code foi aberto.
+- **`{{campos em branco}}`:** só as seções 1 a 3 do `PROFILE.md` bloqueiam o trabalho. Nos outros arquivos, ignore o item em branco, diga o que falta e pergunte uma vez se isso muda o resultado. Um `SALARIES.md` que ainda tem `{{...}}` conta como vazio. Se o idioma da pessoa não estiver definido, responda no idioma da mensagem dela.
+- **O `PROFILE.md` vale mais** que qualquer currículo, texto de LinkedIn ou rascunho. Aponte toda afirmação deles que o `PROFILE.md` contradiga e nunca copie essa afirmação para texto novo.
+- **Anos de experiência:** conte só os anos na função da vaga. Faltar pouco (por exemplo 2,5 de 3+ anos) é limite, não eliminatório: diga isso, use datas exatas, nunca arredonde para cima e cite a experiência vizinha à parte.
+- **Sem permissão de escrita?** Se a execução for só leitura, devolva o texto da linha do painel ou do arquivo em vez de gravar.

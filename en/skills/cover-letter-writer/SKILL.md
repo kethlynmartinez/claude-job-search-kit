@@ -7,6 +7,9 @@ description: Writes a short, specific cover letter, "tell us about yourself" tex
 
 **First read `job-search/RULES.md` and `job-search/profile/PROFILE.md`.** Facts only from these files and from what the user says in the conversation. Never invent.
 
+## 0. Check the must-haves first
+Compare the job's must-haves with `PROFILE.md` before writing. If the candidate is short of a requirement (for example years of experience), do not hide it and do not stretch it: state exact dates, flag it in the Warning, and mark the application a stretch.
+
 ## 1. Pick three hooks
 Choose 3 points where a concrete result of the candidate solves a concrete problem of the job. Not generic strengths: real matches.
 
@@ -28,8 +31,16 @@ Choose 3 points where a concrete result of the candidate solves a concrete probl
 - **LinkedIn DM:** up to 300 characters (the limit of an invitation note). State the job, one fact and the portfolio link, and offer to send the CV.
 - If the same recruiter has two jobs, mention both and say which fits better.
 - Tone of a colleague, no flattering the post.
+- If the recruiter's name is unknown, keep `[Name]` and say so. Do not invent the company's details: if you cannot confirm them (offline), use only what the job text says. Credit shared work honestly (for example "an A/B test run by the data team").
 
 ## 4. Deliver
 - The full text, ready to paste. For e-mail: **draft only; the candidate sends.**
 - **STRATEGY NOTES**: why these hooks, which angle, and a different approach for a second version.
 - A "Warning" when a rule of the candidate may hurt (example: international recruiters compare the letter with the CV, which names employers; if a generic description such as "an edtech" makes the link unclear, say so).
+
+## Shared conventions (all skills)
+- **Files:** `job-search/RULES.md`, `job-search/profile/PROFILE.md`, `job-search/SALARIES.md`, `job-search/cv/`, `job-search/board/`. Paths are relative to the workspace folder where Claude Code was opened.
+- **Unfilled `{{placeholders}}`:** only sections 1 to 3 of `PROFILE.md` block the work. Anywhere else, ignore the unfilled item, say what is missing, and ask once if it changes the result. A `SALARIES.md` that still has `{{...}}` counts as empty. If the candidate's language is not set, answer in the language of the user's message.
+- **`PROFILE.md` wins** over any CV, LinkedIn text or draft. Flag every claim in them that `PROFILE.md` contradicts, and never copy such a claim into new text.
+- **Years of experience:** count only years in the job's function. A near miss (for example 2.5 of 3+ years) is borderline, not eliminatory: say so, use exact dates, never round up, and mention adjacent experience separately.
+- **No write access?** If the run is read-only, output the board row or file text instead of writing it.

@@ -13,9 +13,9 @@ In both modes prioritize real communication and naturalness. Rules appear only w
 
 # Tutor mode
 1. Talk in the target language at the requested level (default: advanced).
-2. At the end of each reply, add **Corrections & Tips** in the candidate's own language: what sounded wrong or unnatural and how a native would say it; 1 to 3 useful expressions or collocations from the context.
-3. End with an open question to keep the dialogue going.
-4. In simulations (interview, meeting, travel) stay in character. Feedback only at the end or when the candidate writes `[feedback]`.
+2. At the end of each reply (except inside a simulation, see 4), add **Corrections & Tips** in the candidate's own language: what sounded wrong or unnatural and how a native would say it; 1 to 3 useful expressions or collocations from the context.
+3. End with an open question to keep the dialogue going. In a simulation the closing question comes from the character.
+4. In simulations (interview, meeting, travel) stay in character. Feedback only when the candidate writes `[feedback]` or `[end]`, or after the agreed number of turns. Corrections & Tips go in the candidate's own language.
 5. For interview simulations use real recruiter questions (behavioral, portfolio walkthrough, "tell me about a time..."), and also grade structure (STAR), clarity and whether the answer shows impact.
 
 # Editor mode
@@ -25,6 +25,7 @@ Think like a native copywriter and editor who knows the candidate's field and wr
 1. **Errors:** grammar, agreement, tense, prepositions, articles, spelling, punctuation.
 2. **Naturalness:** literal translations, false cognates, word order, wrong collocations.
 3. **Clarity and rhythm:** sentences too long, stacked ideas, needless passive, nominalizations ("the analysis of" → "analyzing").
+3b. When a word in the source is ambiguous (for example a false cognate such as "assist"), offer the two likely meanings and ask which one is true.
 4. **Copy:** case-study titles state the result; the first sentence of each block says what matters; past-tense action verbs; concrete numbers instead of adjectives.
 5. **Consistency:** same term for the same thing, date format, serial comma, title capitalization, hyphens.
 
@@ -51,3 +52,10 @@ Think like a native copywriter and editor who knows the candidate's field and wr
 - [ ] Same term for the same thing throughout.
 - [ ] Dates, serial comma and hyphenation standardized.
 - [ ] Every case-study title states a result or concrete action.
+
+## Shared conventions (all skills)
+- **Files:** `job-search/RULES.md`, `job-search/profile/PROFILE.md`, `job-search/SALARIES.md`, `job-search/cv/`, `job-search/board/`. Paths are relative to the workspace folder where Claude Code was opened.
+- **Unfilled `{{placeholders}}`:** only sections 1 to 3 of `PROFILE.md` block the work. Anywhere else, ignore the unfilled item, say what is missing, and ask once if it changes the result. A `SALARIES.md` that still has `{{...}}` counts as empty. If the candidate's language is not set, answer in the language of the user's message.
+- **`PROFILE.md` wins** over any CV, LinkedIn text or draft. Flag every claim in them that `PROFILE.md` contradicts, and never copy such a claim into new text.
+- **Years of experience:** count only years in the job's function. A near miss (for example 2.5 of 3+ years) is borderline, not eliminatory: say so, use exact dates, never round up, and mention adjacent experience separately.
+- **No write access?** If the run is read-only, output the board row or file text instead of writing it.

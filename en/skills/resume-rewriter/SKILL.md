@@ -8,7 +8,7 @@ description: Tailors the candidate's CV to one specific job, using the job's key
 **First read `job-search/RULES.md` and `job-search/profile/PROFILE.md`.** The candidate's rules win over this text. Never invent: facts come from PROFILE.md and the existing CVs in `job-search/cv/`.
 
 ## 1. Pick the base
-Choose the closest existing CV version for the job's area (see the table in `job-search/cv/README.md`). If none fits, create a new version by copying the closest one. Name files `Firstname-Lastname-<Role>[-lang].pdf` (or the pattern the candidate already uses).
+If `cv/README.md` is still a blank table, use the CV file the candidate gives you, or build one from `PROFILE.md`. Otherwise choose the closest existing CV version for the job's area (see the table in `job-search/cv/README.md`). If none fits, create a new version by copying the closest one. Name files `Firstname-Lastname-<Role>[-lang].pdf` (or the pattern the candidate already uses).
 
 ## 2. Keywords
 From the job, list:
@@ -34,10 +34,10 @@ List:
 - Layout (default, change in `RULES.md`): 1 page, reverse-chronological, dates next to the role, single column, no text in images. Fill the page so it reads comfortably: do not squeeze the font; cut text instead.
 
 ## 5. Build and check
-1. Produce the file in the format the candidate uses (HTML to PDF, DOCX, or LaTeX). If there is a build script in `job-search/cv/`, run it.
+1. Produce the file in the format the candidate uses (HTML to PDF, DOCX, or LaTeX). If there is a build script in `job-search/cv/`, run it. If not, write a simple one-column HTML file and render it with `python -I scripts/html_to_pdf.py cv.html cv.pdf` (needs `pip install pymupdf`).
 2. Check the page count.
-3. Run the ATS test: `python scripts/ats_check.py <file.pdf> --keywords "kw1,kw2,..."`. It reads the PDF with three libraries and shows which keywords are found and whether the text order is sane.
-4. Ask the **senior-recruiter** agent to review the CV against the job (it does not edit files). For an international job, ask for experience of recruiting in that country.
+3. Run the ATS test (needs `pip install pymupdf pypdf pdfminer.six` to use all three readers; with fewer, say so): `python -I scripts/ats_check.py <file.pdf> --keywords "kw1,kw2,..."`. It reads the PDF with three libraries and shows which keywords are found and whether the text order is sane.
+4. Ask the **senior-recruiter** agent (if subagents are unavailable, read `senior-recruiter.md` and review it yourself in that role) to review the CV against the job (it does not edit files). For an international job, ask for experience of recruiting in that country.
 5. Apply only the fixes that rest on confirmed facts. Re-run the ATS test.
 
 ## 6. Deliver
@@ -52,3 +52,10 @@ List:
 - UK: call it a "CV"; no photo, birth date, marital status or national ID; state the right to work or sponsorship need in the header; 2 pages are normal.
 - US/Canada: "resume"; no photo or personal data; 1 page for early career.
 - Other countries: check the local convention before adding personal data.
+
+## Shared conventions (all skills)
+- **Files:** `job-search/RULES.md`, `job-search/profile/PROFILE.md`, `job-search/SALARIES.md`, `job-search/cv/`, `job-search/board/`. Paths are relative to the workspace folder where Claude Code was opened.
+- **Unfilled `{{placeholders}}`:** only sections 1 to 3 of `PROFILE.md` block the work. Anywhere else, ignore the unfilled item, say what is missing, and ask once if it changes the result. A `SALARIES.md` that still has `{{...}}` counts as empty. If the candidate's language is not set, answer in the language of the user's message.
+- **`PROFILE.md` wins** over any CV, LinkedIn text or draft. Flag every claim in them that `PROFILE.md` contradicts, and never copy such a claim into new text.
+- **Years of experience:** count only years in the job's function. A near miss (for example 2.5 of 3+ years) is borderline, not eliminatory: say so, use exact dates, never round up, and mention adjacent experience separately.
+- **No write access?** If the run is read-only, output the board row or file text instead of writing it.

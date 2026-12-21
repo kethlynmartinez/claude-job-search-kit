@@ -53,6 +53,11 @@ def norm(s):
 
 
 def main():
+    # Windows consoles (cp1252) crash on ligatures such as "fi"; force UTF-8 output.
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:  # noqa: BLE001
+        pass
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("pdf")
     ap.add_argument("--keywords", default="", help="comma-separated keywords to look for")

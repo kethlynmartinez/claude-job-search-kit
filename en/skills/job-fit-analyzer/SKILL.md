@@ -39,10 +39,17 @@ The 3 facts from the candidate's history that would make a recruiter stop. They 
 
 ## 6. Next steps
 - Which CV version to use, and whether a new one is needed.
-- Suggested asking salary (from `job-search/SALARIES.md`).
+- Suggested asking salary (from `job-search/SALARIES.md`; if it is empty, use the posted range, say the file is empty and ask the candidate to fill it).
 - Record or update the job on the board (`job-search/board/BOARD.md`), with the fit score at the start of the note.
 
 ## Format and rules
 - Clear headings, scores in a simple table.
 - Be frank. Never raise a score to please. Only score what the facts support; if something is unclear, ask.
 - If the candidate wants to apply to a low-score job, respect it and warn once, with the reason.
+
+## Shared conventions (all skills)
+- **Files:** `job-search/RULES.md`, `job-search/profile/PROFILE.md`, `job-search/SALARIES.md`, `job-search/cv/`, `job-search/board/`. Paths are relative to the workspace folder where Claude Code was opened.
+- **Unfilled `{{placeholders}}`:** only sections 1 to 3 of `PROFILE.md` block the work. Anywhere else, ignore the unfilled item, say what is missing, and ask once if it changes the result. A `SALARIES.md` that still has `{{...}}` counts as empty. If the candidate's language is not set, answer in the language of the user's message.
+- **`PROFILE.md` wins** over any CV, LinkedIn text or draft. Flag every claim in them that `PROFILE.md` contradicts, and never copy such a claim into new text.
+- **Years of experience:** count only years in the job's function. A near miss (for example 2.5 of 3+ years) is borderline, not eliminatory: say so, use exact dates, never round up, and mention adjacent experience separately.
+- **No write access?** If the run is read-only, output the board row or file text instead of writing it.

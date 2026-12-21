@@ -17,6 +17,10 @@ Antes de começar, pergunte só o que não estiver no painel ou na conversa: car
 Os 3 pontos mais fortes e reais para negociar (combinação rara de habilidades, urgência da empresa, proposta concorrente real).
 
 ## 3. O número
+- **Quando o número é dito:** só por escrito quando houver proposta ou pedido direto. No primeiro contato com recrutador, não ofereça número (veja o `RULES.md`, Salário).
+- **Sem regras definidas (piso ou teto em branco, `SALARIES.md` vazio):** use a faixa da vaga e dados de mercado, proponha um número com a conta, peça o piso à pessoa e diga que as regras estavam em branco.
+- **Valores anuais:** diga se foram divididos por 12 ou por 14 pagamentos (alguns países pagam 13º e 14º).
+- Se faltar experiência exigida, o topo da faixa é improvável: diga isso.
 - Um número só, calculado pela regra da pessoa (tabela, multiplicador de PJ, ajuste de cidade, teto ou piso). Mostre a conta.
 - Se o teto da pessoa estiver claramente abaixo do mercado para esta vaga, diga numa seção "Aviso", com a faixa e as fontes. A decisão é dela.
 - Exterior: proponha um número com a conta e deixe a pessoa decidir.
@@ -39,3 +43,10 @@ O pacote mínimo que a pessoa deveria aceitar e os sinais de que é melhor recus
 - Nunca sugerir fingir uma proposta concorrente.
 - Lembre que dados salariais são aproximados.
 - Depois de decidido, atualize o campo `asking_salary` da vaga no painel.
+
+## Convenções comuns (todas as skills)
+- **Arquivos:** `job-search/RULES.md`, `job-search/profile/PROFILE.md`, `job-search/SALARIES.md`, `job-search/cv/`, `job-search/board/`. Os caminhos são relativos à pasta de trabalho em que o Claude Code foi aberto.
+- **`{{campos em branco}}`:** só as seções 1 a 3 do `PROFILE.md` bloqueiam o trabalho. Nos outros arquivos, ignore o item em branco, diga o que falta e pergunte uma vez se isso muda o resultado. Um `SALARIES.md` que ainda tem `{{...}}` conta como vazio. Se o idioma da pessoa não estiver definido, responda no idioma da mensagem dela.
+- **O `PROFILE.md` vale mais** que qualquer currículo, texto de LinkedIn ou rascunho. Aponte toda afirmação deles que o `PROFILE.md` contradiga e nunca copie essa afirmação para texto novo.
+- **Anos de experiência:** conte só os anos na função da vaga. Faltar pouco (por exemplo 2,5 de 3+ anos) é limite, não eliminatório: diga isso, use datas exatas, nunca arredonde para cima e cite a experiência vizinha à parte.
+- **Sem permissão de escrita?** Se a execução for só leitura, devolva o texto da linha do painel ou do arquivo em vez de gravar.

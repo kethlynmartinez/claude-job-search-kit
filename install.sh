@@ -31,6 +31,6 @@ else
   cp -R "$SRC/templates/job-search" "$WORKSPACE/job-search"
   echo "templates -> $WORKSPACE/job-search"
 fi
-mkdir -p "$WORKSPACE/scripts" && cp "$ROOT/scripts/ats_check.py" "$WORKSPACE/scripts/"
+mkdir -p "$WORKSPACE/scripts" && cp "$ROOT"/scripts/*.py "$WORKSPACE/scripts/"
 echo
 echo "Done. Next: open Claude Code in $WORKSPACE and fill job-search/profile/PROFILE.md and job-search/RULES.md."

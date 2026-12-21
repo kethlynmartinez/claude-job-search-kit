@@ -8,7 +8,7 @@ description: Adapta o currículo a uma vaga específica, usa as palavras-chave d
 **Antes de tudo, leia `job-search/RULES.md` e `job-search/profile/PROFILE.md`.** As regras da pessoa prevalecem. Nunca invente: os fatos vêm do PROFILE.md e dos currículos existentes em `job-search/cv/`.
 
 ## 1. Escolher a base
-Pela área da vaga, escolha a versão existente mais próxima (tabela em `job-search/cv/README.md`). Se nenhuma servir, crie uma nova copiando a mais próxima. Nome do arquivo: `Nome-Sobrenome-<Cargo>[-idioma].pdf` (ou o padrão que a pessoa já usa).
+Se o `cv/README.md` ainda for uma tabela em branco, use o currículo que a pessoa entregar ou monte um a partir do `PROFILE.md`. Senão, pela área da vaga, escolha a versão existente mais próxima (tabela em `job-search/cv/README.md`). Se nenhuma servir, crie uma nova copiando a mais próxima. Nome do arquivo: `Nome-Sobrenome-<Cargo>[-idioma].pdf` (ou o padrão que a pessoa já usa).
 
 ## 2. Palavras-chave
 Da vaga, levante:
@@ -34,10 +34,10 @@ Liste:
 - Layout padrão (mude no `RULES.md`): 1 página, ordem cronológica inversa, datas ao lado do cargo, uma coluna, sem texto em imagem. Preencha a página para ler com folga: não aperte a fonte; corte texto.
 
 ## 5. Gerar e checar
-1. Gere o arquivo no formato que a pessoa usa (HTML para PDF, DOCX ou LaTeX). Se houver script de build em `job-search/cv/`, rode.
+1. Gere o arquivo no formato que a pessoa usa (HTML para PDF, DOCX ou LaTeX). Se houver script de build em `job-search/cv/`, rode. Se não houver, escreva um HTML simples de uma coluna e gere o PDF com `python -I scripts/html_to_pdf.py cv.html cv.pdf` (precisa de `pip install pymupdf`).
 2. Confira o número de páginas.
-3. Rode o teste de ATS: `python scripts/ats_check.py <arquivo.pdf> --keywords "kw1,kw2,..."`. Ele lê o PDF com três bibliotecas e mostra quais palavras-chave são encontradas e se a ordem do texto faz sentido.
-4. Peça ao agente **senior-recruiter** que revise o currículo contra a vaga (ele não edita arquivos). Para vaga internacional, peça experiência de recrutamento naquele país.
+3. Rode o teste de ATS (precisa de `pip install pymupdf pypdf pdfminer.six` para usar os três leitores; com menos, diga isso): `python -I scripts/ats_check.py <arquivo.pdf> --keywords "kw1,kw2,..."`. Ele lê o PDF com três bibliotecas e mostra quais palavras-chave são encontradas e se a ordem do texto faz sentido.
+4. Peça ao agente **senior-recruiter** (se não houver subagentes, leia o `senior-recruiter.md` e revise você mesmo nesse papel) que revise o currículo contra a vaga (ele não edita arquivos). Para vaga internacional, peça experiência de recrutamento naquele país.
 5. Aplique só as correções que se apoiam em fatos confirmados. Rode o ATS de novo.
 
 ## 6. Entrega
@@ -52,3 +52,10 @@ Liste:
 - Reino Unido: chama-se "CV"; sem foto, data de nascimento, estado civil ou documento; diga o direito de trabalho ou a necessidade de patrocínio no cabeçalho; duas páginas é normal.
 - EUA/Canadá: "resume"; sem foto nem dados pessoais; 1 página no início de carreira.
 - Outros países: confira a convenção local antes de incluir dados pessoais.
+
+## Convenções comuns (todas as skills)
+- **Arquivos:** `job-search/RULES.md`, `job-search/profile/PROFILE.md`, `job-search/SALARIES.md`, `job-search/cv/`, `job-search/board/`. Os caminhos são relativos à pasta de trabalho em que o Claude Code foi aberto.
+- **`{{campos em branco}}`:** só as seções 1 a 3 do `PROFILE.md` bloqueiam o trabalho. Nos outros arquivos, ignore o item em branco, diga o que falta e pergunte uma vez se isso muda o resultado. Um `SALARIES.md` que ainda tem `{{...}}` conta como vazio. Se o idioma da pessoa não estiver definido, responda no idioma da mensagem dela.
+- **O `PROFILE.md` vale mais** que qualquer currículo, texto de LinkedIn ou rascunho. Aponte toda afirmação deles que o `PROFILE.md` contradiga e nunca copie essa afirmação para texto novo.
+- **Anos de experiência:** conte só os anos na função da vaga. Faltar pouco (por exemplo 2,5 de 3+ anos) é limite, não eliminatório: diga isso, use datas exatas, nunca arredonde para cima e cite a experiência vizinha à parte.
+- **Sem permissão de escrita?** Se a execução for só leitura, devolva o texto da linha do painel ou do arquivo em vez de gravar.
