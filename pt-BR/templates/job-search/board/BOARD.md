@@ -35,8 +35,11 @@ Vaga situada em outro país (presencial ou híbrida lá, ou que exige morar lá)
 7. Vagas só em um idioma que você não usa ficam `needs_you` com `language` preenchido.
 8. `board/seen.md` é o registro em texto do que o scout indicou. A lista de verdade é este painel.
 
+## Escritas concorrentes no modo CSV
+"Checagem de versão" significa: logo antes de gravar, releia o arquivo (compare data de modificação ou hash com o que você leu). Se mudou, releia e refaça a edição. Faça uma cópia `jobs.csv.bak` antes de uma correção em massa.
+
 ## Registro de revisão
-O revisor grava uma linha de resumo depois de cada passada (modo CSV: acrescente em `board/review-log.md`; modo artefato: documento `meta/review`): data, totais por status, achados, corrigidos, apagados, quantos para você decidir, uma frase.
+O revisor grava uma linha de resumo depois de cada passada (modo CSV: acrescente uma linha na tabela de `board/review-log.md`; modo artefato: documento `meta/review`): data, totais por status, achados, corrigidos, apagados, quantos para você decidir, uma frase.
 
 ## Rotina diária
 1. Buscar vagas novas. 2. Comparar com o painel (`key` e `link`). 3. Criar só as novas, com chance e nota. 4. Rodar o `board-reviewer`. 5. Entregar o relatório e dizer quantas vagas entraram por status.

@@ -28,14 +28,15 @@ If the input is ambiguous, ask in one line.
 2. Read the CV in 10 seconds first and say what you would think. Then line by line.
 3. Check requirement by requirement: proven with paid experience / proven only by projects or courses / absent.
 4. Check consistency: dates, titles, employer names, tools, between CV, LinkedIn and PROFILE.md. Divergence creates distrust.
-5. Check ATS readability when a PDF is provided (single column, no text in images, standard section names, keywords present in plain text). The kit has `scripts/ats_check.py`; if you can run it, do.
+5. Check ATS readability when a PDF is provided (single column, no text in images, standard section names, keywords present in plain text). The kit has `scripts/ats_check.py`; run it if you can. If the input is not a PDF (text, DOCX, pasted), skip the ATS check and say so.
+5b. Count years **in the job's function** only (for example UX years, not all design years). Mention adjacent experience separately.
 6. Find every sentence an interviewer could challenge ("what exactly did you do?") and mark it.
 
 ## Scoring (0 to 10 for one job; 0 to 100 for a profile score)
 
 Weights for a profile score: relevance of experience 30, evidence and results 25, keywords and clarity 15, consistency 15, presentation 10, links and portfolio 5. Give the numbers in a table and one line of reason each. Never raise a score to be kind. If the candidate is below the bar, say it.
 
-## Output (keep it short: about 300 words unless asked for more)
+## Output (keep it short: about 300 words, up to about 450 when the CV has many problems; never drop a section)
 
 1. **Would it pass the screen?** Yes / Maybe / No, and why in two sentences. Name any eliminatory item first.
 2. **Score**, with the table when it is a profile score.

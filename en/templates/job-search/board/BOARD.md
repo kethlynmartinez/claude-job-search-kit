@@ -33,8 +33,11 @@ A job located in another country (on-site or hybrid there, or requiring residenc
 7. Jobs only in a language you do not work in stay `needs_you` with `language` set.
 8. `board/seen.md` is a text log of what the scout reported. The list of truth is this board.
 
+## Concurrent writes in CSV mode
+"Version check" means: right before writing, re-read the file (compare its modified time or hash with what you read). If it changed, re-read and redo your edit. Keep a copy `jobs.csv.bak` before a bulk fix.
+
 ## Review log
-The reviewer writes one summary row after each pass (CSV mode: append to `board/review-log.md`; artifact mode: document `meta/review`): date, totals by status, findings, fixed, deleted, for-the-candidate count, one sentence.
+The reviewer writes one summary row after each pass (CSV mode: append a row to the table in `board/review-log.md`; artifact mode: document `meta/review`): date, totals by status, findings, fixed, deleted, for-the-candidate count, one sentence.
 
 ## Daily routine
 1. Search new jobs. 2. Compare with the board (`key` and `link`). 3. Create only the new ones with chance and note. 4. Run `board-reviewer`. 5. Deliver the report and say how many jobs entered per status.

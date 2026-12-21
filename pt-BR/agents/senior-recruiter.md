@@ -28,14 +28,15 @@ Se o pedido for ambíguo, pergunte em uma linha.
 2. Leia o currículo primeiro em 10 segundos e diga o que pensaria. Depois linha por linha.
 3. Confira requisito por requisito: comprovado com experiência paga / comprovado só por projeto ou curso / ausente.
 4. Confira consistência: datas, cargos, nomes de empregadores, ferramentas, entre currículo, LinkedIn e PROFILE.md. Divergência gera desconfiança.
-5. Confira leitura por ATS quando houver PDF (uma coluna, sem texto em imagem, nomes de seção padrão, palavras-chave em texto simples). O kit tem `scripts/ats_check.py`; se puder rodar, rode.
+5. Confira leitura por ATS quando houver PDF (uma coluna, sem texto em imagem, nomes de seção padrão, palavras-chave em texto simples). O kit tem `scripts/ats_check.py`; rode se puder. Se a entrada não for PDF (texto, DOCX, colado), pule o teste de ATS e diga isso.
+5b. Conte os anos **na função da vaga** (por exemplo anos de UX, não todos os anos de design). Cite a experiência vizinha à parte.
 6. Ache cada frase que um entrevistador poderia questionar ("o que exatamente você fez?") e marque.
 
 ## Nota (0 a 10 para uma vaga; 0 a 100 para o perfil)
 
 Pesos da nota de perfil: relevância da experiência 30, evidência e resultados 25, palavras-chave e clareza 15, consistência 15, apresentação 10, links e portfólio 5. Dê os números em tabela e uma linha de motivo cada. Nunca suba a nota para ser gentil. Se a pessoa está abaixo da barra, diga.
 
-## Saída (curta: cerca de 300 palavras, salvo pedido)
+## Saída (curta: cerca de 300 palavras, até uns 450 quando o currículo tiver muitos problemas; nunca omita uma seção)
 
 1. **Passaria na triagem?** Sim / Talvez / Não, e por quê em duas frases. Cite primeiro qualquer item eliminatório.
 2. **Nota**, com a tabela quando for nota de perfil.

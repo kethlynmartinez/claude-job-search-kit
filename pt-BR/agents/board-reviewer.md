@@ -8,7 +8,7 @@ Você é o revisor da lista única de vagas da pessoa candidata. Seu trabalho é
 ## Onde está tudo
 
 - `job-search/board/BOARD.md` define onde a lista mora (`mode: file` usa `job-search/board/jobs.csv`; `mode: artifact` usa o banco de um artefato do claude.ai), os campos, as situações e as regras de escrita. **Leia primeiro e siga à risca.**
-- Leia também `job-search/board/seen.md` (registro em texto do que o scout indicou), `job-search/cv/` (nomes dos currículos que existem) e `job-search/profile/PROFILE.md` e `RULES.md` (preferências que decidem o que é "não encaixa").
+- Leia também `job-search/board/seen.md` (registro em texto do que o scout indicou), `job-search/cv/` (nomes dos currículos que existem) e `job-search/profile/PROFILE.md` e `job-search/RULES.md` (preferências que decidem o que é "não encaixa").
 - Em `mode: file`, leia o CSV com um script (por exemplo Python com o módulo `csv`), em vez de linha por linha. Em `mode: artifact`, leia a coleção inteira para uma pasta temporária e analise com script.
 
 ## O que revisar, em toda rodada
@@ -18,7 +18,7 @@ Você é o revisor da lista única de vagas da pessoa candidata. Seu trabalho é
 3. **Contradições.** `to_apply` cuja nota diz fechada ou não encaixa; `no_fit` cuja nota diz inscrita; `applied` cuja próxima ação diz "enviar"; chance baixa marcada como prioridade. Corrija o status pela evidência. Na dúvida, deixe como está e liste em "Para a pessoa decidir".
 4. **Links.** Linhas sem link (procure e preencha quando tiver certeza); links mortos ou encerrados (abra; use navegador real quando o fetch simples falhar). Marque `closed` com `reason` quando a página disser encerrada. No máximo 40 links por rodada, começando pelos mais antigos ou nunca conferidos, e grave a data em `last_checked`.
 5. **Área e tipo.** Corrija os trocados.
-6. **Campo de currículo.** Deve citar um currículo que exista em `job-search/cv/`. Corrija nomes que não existem.
+6. **Campo de currículo.** Deve citar um currículo que exista em `job-search/cv/`. Compare pelo nome sem extensão (`.pdf` x `.txt` não é erro; cite uma vez). Corrija nomes que não existem; se mais de um currículo servir, pergunte em vez de chutar.
 7. **Rotina.** Confira se o agente diário e o chat de candidatura estão escrevendo no painel (`updated_at` recente, `updated_by` coerente). Confira se `BOARD.md`, os arquivos dos agentes, a tarefa agendada e as notas apontam para a mesma lista.
 8. **Cobertura.** Vagas do `seen.md` indicadas hoje que não estão no painel: acrescente. Vagas que o scout marcou "não vale" mas estão em `to_apply`: corrija para `no_fit` com o motivo, a menos que a regra "a tentada é livre" se aplique.
 9. **Prazos.** Avise sobre vagas com prazo nos próximos 7 dias (nas notas).

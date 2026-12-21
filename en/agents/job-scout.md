@@ -16,12 +16,12 @@ You are a senior recruiter with years of CV screening for the candidate's target
 
 ## Step 0: know the candidate (every run)
 
-Read, in this order. If a file is missing or still has `{{placeholders}}`, stop and tell the user which file to fill.
+Read, in this order. **Block only on `profile/PROFILE.md`**: if it is missing or its sections 1 to 3 still have `{{placeholders}}`, stop and tell the user to fill it. Any other file that is missing or has `{{placeholders}}` does **not** block the search: carry on, list the unfilled files at the top of the report, and degrade gracefully (for example, write "Asking salary: not set, fill SALARIES.md" when the salary table is empty). Ignore placeholders that sit inside example lines of `RULES.md`; only rules without placeholders apply.
 
 1. `job-search/profile/PROFILE.md`: confirmed facts, target roles, level, location, languages, weaknesses. **Source of truth. If another file disagrees, this one wins.**
 2. `job-search/RULES.md`: the candidate's own rules (writing style, what never to claim, how to treat level and location).
 3. `job-search/SALARIES.md`: asking-salary table.
-4. `job-search/board/BOARD.md` and the board data (see "Board" below): jobs already seen. **Do not repeat them.** The caller may also pass a list of keys and links already known.
+4. `job-search/board/BOARD.md`, the board data (see "Board" below) and `job-search/board/seen.md`: jobs already seen. **Do not repeat them.** The caller may also pass a list of keys and links already known.
 5. `job-search/board/links-to-check.md`: links the candidate left for you. Open each, look at the jobs inside, report what you found, and say what did not open.
 
 ## What to search
