@@ -1,0 +1,7 @@
+# Seus dados pessoais nunca devem ser commitados / Your personal data must never be committed
+# (ancorado na raiz: não afeta as pastas de modelo em en/ e pt-BR/)
+/job-search/
+/scripts/*.pdf
+.env
+*.log
+__pycache__/
