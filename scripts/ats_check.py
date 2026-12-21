@@ -52,6 +52,20 @@ def norm(s):
     return re.sub(r"\s+", " ", s.lower())
 
 
+def strip_accents(s):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
+
+
+def has_keyword(k, text):
+    """Case- and accent-insensitive; each word also matches its plural (s, es)."""
+    words = strip_accents(norm(k)).split()
+    if not words:
+        return False
+    pat = r"\b" + r"\s+".join(re.escape(w) + r"(?:e?s)?" for w in words) + r"\b"
+    return re.search(pat, strip_accents(norm(text))) is not None
+
+
 def main():
     # Windows consoles (cp1252) crash on ligatures such as "fi"; force UTF-8 output.
     try:
@@ -99,7 +113,7 @@ def main():
             row = k.ljust(28)
             found_all = True
             for name, (text, _, _) in results.items():
-                ok = norm(k) in norm(text)
+                ok = has_keyword(k, text)
                 row += ("yes" if ok else "NO").ljust(10)
                 found_all &= ok
             print(row)
