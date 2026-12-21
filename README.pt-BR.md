@@ -107,7 +107,7 @@ Seus dados ficam em `job-search/`, na sua máquina. Se a pasta de trabalho for u
 
 ## Limites
 
-São prompts, e o comportamento do modelo varia. Os três agentes e sete das oito skills foram testados uma vez cada (a `natural-writing` é nova e ainda não foi testada), com uma candidata fictícia e erros plantados de propósito. Não há testes automatizados. Sites de vagas mudam e bloqueiam automação, então `job-search/sources.md` é um ponto de partida. ATS, salários e convenções de currículo mudam por país e empresa.
+São prompts, e o comportamento do modelo varia. Os três agentes e sete das oito skills foram testados uma vez cada (a `natural-writing` teve um teste feito por mim, com texto de erros plantados), com uma candidata fictícia e erros plantados de propósito. Não há testes automatizados. Sites de vagas mudam e bloqueiam automação, então `job-search/sources.md` é um ponto de partida. ATS, salários e convenções de currículo mudam por país e empresa.
 
 ## Contribuir e licença
 

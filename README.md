@@ -107,7 +107,7 @@ Your data stays in `job-search/`, on your machine. If your workspace is a git re
 
 ## Limits
 
-These are prompts, and model behavior varies. The three agents and seven of the eight skills were tested once each (`natural-writing` is new and has not been tested yet), on a fictional candidate with planted errors. There are no automated tests. Job sites change and block automation, so `job-search/sources.md` is a starting point. ATS behavior, salaries and CV conventions differ by country and company.
+These are prompts, and model behavior varies. The three agents and seven of the eight skills were tested once each (`natural-writing` had one self-run test with a planted-error text), on a fictional candidate with planted errors. There are no automated tests. Job sites change and block automation, so `job-search/sources.md` is a starting point. ATS behavior, salaries and CV conventions differ by country and company.
 
 ## Contributing and license
 
