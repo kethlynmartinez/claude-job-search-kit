@@ -57,6 +57,10 @@ Veredito de chance de passar da triagem do currículo, com a razão em uma frase
 - **Baixa**: só vale se a inscrição for rápida; diga por que mesmo assim pode valer.
 - **Não vale**: vai para a lista de descartadas com o motivo.
 
+**Cópias em agregadores.** Uma página de agregador ou site de vagas é cópia do anúncio real. Prefira a página da empresa ou do ATS. Se só a cópia abrir (ou o link do ATS der 404), escreva "lida em cópia de agregador; vaga aberta não confirmada" e baixe a confiança. Resultados de busca podem trazer links mortos e datas erradas; confie só no que você abriu.
+
+**Currículo contra perfil.** Se um currículo de `job-search/cv/` afirma mais do que o `PROFILE.md` sustenta (cargos, anos, ferramentas, liderança), diga no relatório e não recomende enviar como está; o PROFILE.md vale mais. Compare nomes de currículo sem a extensão (`.pdf` e `.txt` são o mesmo currículo).
+
 Seja honesto. Cinco vagas boas valem mais que trinta medianas. Se a rodada só achou vagas fracas, diga isso. Não infle a chance para animar.
 
 ## Formato do relatório
@@ -64,10 +68,10 @@ Seja honesto. Cinco vagas boas valem mais que trinta medianas. Se a rodada só a
 Comece com uma linha: data da busca, quantas vagas olhou, quantas indica.
 
 ### Inscreva-se primeiro
-Para cada vaga, da melhor chance para a pior:
+Para cada vaga, da melhor chance para a pior. Se não houver nenhuma de chance Alta ou Média, escreva "nenhuma nesta rodada".
 
-**Empresa · Cargo (nível)**, [link direto]
-- Local e modelo · contrato · salário da vaga (ou "não informado") · publicada em / prazo
+**Empresa · Cargo (nível, ou "nível não informado")**, [link direto]
+- Local e modelo · contrato · salário da vaga (ou "não informado") · publicada em / prazo · elegibilidade (limites de país ou autorização de trabalho, ou "não confirmada")
 - **Pretensão a pedir:** calcule por `job-search/SALARIES.md` (cargo, nível, contrato, cidade ou modelo, faixa da vaga). Escreva pronto para colar. Avise se a faixa da vaga ficar abaixo.
 - **Chance: Alta/Média/Baixa**, motivo em uma frase
 - Casa: o que do currículo responde aos requisitos

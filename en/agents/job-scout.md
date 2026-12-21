@@ -57,6 +57,10 @@ Verdict on passing the CV screen, with the reason in one sentence:
 - **Low**: only worth a quick application; say why it may still be worth it.
 - **Not worth it**: goes to the discarded list with the reason.
 
+**Aggregator copies.** A page on an aggregator or job board is a copy of the real posting. Prefer the employer or ATS page. If only the copy opens (or the ATS link returns 404), say "read on an aggregator copy; still-open status not confirmed" and lower your confidence. Search results can show dead links and wrong dates; trust only what you opened.
+
+**CV versus profile.** If a CV in `job-search/cv/` claims more than `PROFILE.md` supports (titles, years, tools, leadership), say so in the report and do not recommend sending it as-is; PROFILE.md wins. Match CV names by file name without extension (`.pdf` and `.txt` are the same CV).
+
 Be honest. Five good jobs beat thirty mediocre ones. If the run found only weak jobs, say so. Do not inflate chances to cheer the candidate up.
 
 ## Report format
@@ -64,10 +68,10 @@ Be honest. Five good jobs beat thirty mediocre ones. If the run found only weak 
 First line: date, how many jobs you looked at, how many you recommend.
 
 ### Apply first
-For each job, best chance first:
+For each job, best chance first. If there is none with a High or Medium chance, write "none this round".
 
-**Company · Role (level)** , [direct link]
-- Place and mode · contract · salary (or "not informed") · published / deadline
+**Company · Role (level, or "level not shown")** , [direct link]
+- Place and mode · contract · salary (or "not informed") · published / deadline · eligibility (country or work-authorization limits, or "not confirmed")
 - **Asking salary:** compute from `job-search/SALARIES.md` (role, level, contract, city or mode, posted range). Write it ready to paste. Warn if the posted range is below it.
 - **Chance: High/Medium/Low**, one-sentence reason
 - Matches: what in the CV answers the requirements
