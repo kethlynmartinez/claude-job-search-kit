@@ -5,6 +5,9 @@ Usage:
     python -I scripts/html_to_pdf.py cv.html cv.pdf [--margin 50]
 
 Install:  pip install pymupdf
+Fonts: PyMuPDF maps `font-family: Arial/Helvetica/sans-serif` to its built-in Helvetica
+(metrically the same as Arial). Calibri or Times are not embedded unless you load the
+font files into the Story archive; Helvetica and Times (serif) work out of the box.
 Tips: use plain HTML and CSS (fonts, sizes, margins, lists). Single column, no images
 for text. Then run scripts/ats_check.py on the PDF.
 """

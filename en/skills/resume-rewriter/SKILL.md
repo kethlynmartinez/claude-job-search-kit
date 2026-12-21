@@ -31,7 +31,7 @@ List:
 - Reorder the bullets inside each role so the most relevant comes first.
 - Summary: up to 3 lines aimed at the job. Do not open with years of experience; avoid empty phrases ("results-oriented professional").
 - Keep dates, employers and titles as in the sources. Exception only if `RULES.md` allows a title framed by area.
-- Layout (default, change in `RULES.md`): 1 page, reverse-chronological, dates next to the role, single column, no text in images. Fill the page so it reads comfortably: do not squeeze the font; cut text instead.
+- Layout (default, change in `RULES.md`): 1 page, reverse-chronological, dates next to the role, single column, no text in images, one ATS-safe font (Arial by default; Calibri, Times New Roman, Helvetica, Georgia, Verdana, Cambria, Garamond or Tahoma also read well; follow the font in `RULES.md` if set). Fill the page so it reads comfortably: do not squeeze the font; cut text instead.
 
 ## 5. Build and check
 1. Produce the file in the format the candidate uses (HTML to PDF, DOCX, or LaTeX). If there is a build script in `job-search/cv/`, run it. If not, write a simple one-column HTML file and render it with `python -I scripts/html_to_pdf.py cv.html cv.pdf` (needs `pip install pymupdf`).

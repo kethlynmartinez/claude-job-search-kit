@@ -29,6 +29,7 @@
 
 ## 4. CV
 - Choose the version by job area (table in `cv/README.md`).
+- **Font (ATS-safe).** Use one standard font that ATS parsers read reliably: **Arial** (the author's choice), Calibri, Times New Roman, Helvetica, Georgia, Verdana, Cambria, Garamond or Tahoma. Body 10 to 12 pt is the usual range (the author's CVs use about 9.4 to 9.8 pt to fit one page; go below 10 only if the page stays easy to read). Avoid decorative fonts, icon fonts, text inside images, text boxes, tables for layout, multiple columns, headers and footers for key data. Use a PDF with selectable text. Chosen font: {{FONT}}.
 - **(example)** 1 page, reverse-chronological, dates beside the role, keywords in the Skills section (not stuffed into bullets), strongest projects first.
 - **(example)** Everything the summary claims must be proven in a role or project of the same CV.
 - **(example)** Spacing: easy to read, no cramped lines, no big empty space at the end. Text should end near the bottom margin; cut text instead of shrinking the font.

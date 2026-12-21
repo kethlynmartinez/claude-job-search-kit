@@ -30,6 +30,7 @@
 
 ## 4. Currículo
 - Escolha a versão pela área da vaga (tabela em `cv/README.md`).
+- **Fonte (segura para ATS).** Use uma fonte padrão que os leitores de ATS leem bem: **Arial** (a escolha da autora), Calibri, Times New Roman, Helvetica, Georgia, Verdana, Cambria, Garamond ou Tahoma. Corpo de 10 a 12 pt é o usual (os currículos da autora usam cerca de 9,4 a 9,8 pt para caber em uma página; só vá abaixo de 10 se a página continuar fácil de ler). Evite fontes decorativas, fontes de ícones, texto dentro de imagem, caixas de texto, tabelas para layout, várias colunas e dados importantes em cabeçalho ou rodapé. Use PDF com texto selecionável. Fonte escolhida: {{FONTE}}.
 - **(exemplo)** 1 página, ordem cronológica inversa, datas ao lado do cargo, palavras-chave na seção Competências (não enfiadas nos tópicos), projetos mais fortes primeiro.
 - **(exemplo)** Tudo o que o resumo afirma precisa estar provado num cargo ou projeto do mesmo currículo.
 - **(exemplo)** Espaçamento: fácil de ler, sem linhas apertadas, sem espaço grande vazio no fim. O texto deve terminar perto da margem inferior; corte texto em vez de reduzir a fonte.

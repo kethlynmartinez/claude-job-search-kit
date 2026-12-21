@@ -31,7 +31,7 @@ Liste:
 - Reordene os tópicos de cada cargo para o mais relevante vir primeiro.
 - Resumo de até 3 linhas voltado à vaga. Não abra com tempo de experiência e evite frases vazias ("profissional orientada a resultados").
 - Mantenha datas, empresas e cargos como nas fontes. Exceção só se o `RULES.md` permitir enquadrar o cargo pela área.
-- Layout padrão (mude no `RULES.md`): 1 página, ordem cronológica inversa, datas ao lado do cargo, uma coluna, sem texto em imagem. Preencha a página para ler com folga: não aperte a fonte; corte texto.
+- Layout padrão (mude no `RULES.md`): 1 página, ordem cronológica inversa, datas ao lado do cargo, uma coluna, sem texto em imagem, uma fonte segura para ATS (Arial por padrão; Calibri, Times New Roman, Helvetica, Georgia, Verdana, Cambria, Garamond ou Tahoma também são bem lidas; siga a fonte do `RULES.md` se estiver definida). Preencha a página para ler com folga: não aperte a fonte; corte texto.
 
 ## 5. Gerar e checar
 1. Gere o arquivo no formato que a pessoa usa (HTML para PDF, DOCX ou LaTeX). Se houver script de build em `job-search/cv/`, rode. Se não houver, escreva um HTML simples de uma coluna e gere o PDF com `python -I scripts/html_to_pdf.py cv.html cv.pdf` (precisa de `pip install pymupdf`).
