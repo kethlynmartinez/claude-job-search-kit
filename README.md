@@ -4,7 +4,7 @@ English · [Português (Brasil)](README.pt-BR.md)
 
 Agents and skills for [Claude Code](https://claude.com/claude-code) that keep a job search organized. They find postings, judge each one frankly, tailor your CV without stretching the truth, keep a single job list, and prepare you for interviews and salary talks.
 
-Everything is plain Markdown. There is no server, no account and no required dependency, and the repository holds no personal data: your profile lives in files that only you fill in, on your own machine.
+Everything is plain text (Markdown). Besides Claude Code itself, you do not need to install any program, run a server or create another account. Python is only needed if you want the two PDF scripts. The repository holds no personal data: your profile lives in files that only you fill in, on your own machine.
 
 ## Agents and skills in plain words
 

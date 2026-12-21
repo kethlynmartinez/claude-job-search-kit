@@ -4,7 +4,7 @@
 
 Agentes e skills do [Claude Code](https://claude.com/claude-code) para uma busca de emprego organizada. Eles acham vagas, avaliam cada uma com franqueza, adaptam o currículo sem exagerar, mantêm uma lista só e preparam você para entrevista e negociação.
 
-São arquivos Markdown. Não há servidor, conta nem dependência obrigatória, e o repositório não traz nenhum dado pessoal: o seu perfil fica em arquivos que só você preenche, na sua máquina.
+São arquivos de texto simples (Markdown). Além do próprio Claude Code, você não precisa instalar nenhum programa, rodar um servidor nem criar outra conta. Python só é necessário se quiser usar os dois scripts de PDF. O repositório não traz nenhum dado pessoal: o seu perfil fica em arquivos que só você preenche, na sua máquina.
 
 ## Agente e skill, em duas linhas
 
